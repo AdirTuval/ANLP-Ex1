@@ -1,0 +1,7 @@
+torch
+transformers
+datasets
+evaluate
+wandb
+accelerate
+numpy
